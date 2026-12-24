@@ -13,11 +13,12 @@ I'm **Chaitany Saini**, the indie dev behind **Chaitany Builds** — an independ
 
 ## Games
 
-3 games live on itch.io:
+4 games live on itch.io:
 
 - **WARD 13**
 - **HALF THAWED**
 - **OUT LIKE A KNIGHT**
+- **The Tutor**
 
 Play them at [quietfrost-games-studio.itch.io](https://quietfrost-games-studio.itch.io)
 
